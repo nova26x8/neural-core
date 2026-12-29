@@ -2,6 +2,8 @@
 
 Thanks for helping improve NEURAL CORE. Bug reports, balance feedback, ideas, documentation, tests, and code are welcome.
 
+AI tools are welcome in your contribution process. You can use them to explore ideas, understand unfamiliar code, investigate bugs, or help write code and documentation. Please review the output, run relevant tests, and make sure you understand and can explain the changes you submit. Do not provide AI tools with private information, credentials, or code you are not allowed to share.
+
 ## Before opening an issue or pull request
 
 - Search existing issues to avoid duplicates.

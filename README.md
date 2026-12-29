@@ -10,6 +10,7 @@ This is my current best attempt at the idea, made with help from free GitHub AI 
 - Suggest gameplay, UI, performance, accessibility, or documentation improvements.
 - Submit a pull request with a focused change and a short explanation of how you tested it.
 - You do not need to work on AI to help: Rust, graphics, simulation balance, testing, and writing are all useful.
+- AI-assisted contributions are welcome too. Feel free to use AI tools to brainstorm, investigate bugs, or help build improvements; please review and test the result and describe what you changed.
 
 Please do not upload proprietary model weights, save files, logs, or packaged builds in issues or pull requests. The large GGUF models are optional and are not included in this repository.
 
