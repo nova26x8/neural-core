@@ -1,0 +1,12 @@
+graphics_api = "auto"
+vsync = true
+
+[ai.advisor]
+path = "models/advisor.gguf"
+model = "Qwen3-1.7B-Q4_K_M.gguf"
+size_gb = 1.11
+
+[ai.rivals]
+path = "models/rivals.gguf"
+model = "Qwen2.5-3B-Q4_K_M.gguf"
+size_gb = 1.93

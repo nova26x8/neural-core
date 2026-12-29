@@ -1,0 +1,10 @@
+/target/
+/config.toml
+/save.json
+/save_*.json
+/dist/
+/logs/
+/screenshots/
+/neural_core.log
+/sidecar.log
+*.gguf
